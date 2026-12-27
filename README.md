@@ -21,7 +21,7 @@ Für die Kompilierung und Installation werden `git` und der C++-Compiler `g++` b
 Repository klonen und das Installationsskript ausführen:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/sceptical-git/forex.git
 cd forex
 chmod +x ./install.sh
 ./install.sh
