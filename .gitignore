@@ -1,0 +1,16 @@
+# Linux-Dateimanager & Papierkorb
+.directory
+.Trash-*
+
+# Editor-Backup- & Swap-Dateien (z. B. Vim, Nano, Gedit)
+*~
+*.swp
+*.swo
+.*.swp
+
+# Lokale Umgebungs-, Konfigurations- & Logdateien
+.env
+*.log
+
+# Push-script
+push.sh
